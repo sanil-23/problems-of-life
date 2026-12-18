@@ -53,7 +53,7 @@ LIBRARY = {
     "glasses": {"maxwell_strain", "maxwell_time"},
     "polymers": {"shear_modulus", "youngs_modulus"},
     # Electricity and magnetism
-    "electrostatics": {"force", "potential_energy"},
+    "electrostatics": {"force", "potential_energy", "force_exact", "potential_energy_exact"},
     "magnetism": {"field_of_wire", "field_in_coil", "force_on_charge", "circle_radius"},
     "circuits": {"heat_per_time", "power", "stored_energy"},
     "coils": {"energy_in_coil"},
